@@ -1,6 +1,6 @@
 pkgname=libclc
-pkgver=21.1.0
-pkgrel=1
+pkgver=21.1.3
+pkgrel=2
 pkgdesc="Library requirements of the OpenCL C programming language"
 arch=('x86_64')
 url="https://libclc.llvm.org/"
@@ -17,7 +17,7 @@ makedepends=(
     'spirv-llvm-translator'
 )
 source=(https://github.com/llvm/llvm-project/releases/download/llvmorg-${pkgver}/${pkgname}-${pkgver}.src.tar.xz)
-sha256sums=(1fa36516a5bd56fd2bd4e6d327a85b6ee226747a79a17b004fc1a09933376743)
+sha256sums=(7ec2e1207739d617580a3585549c55cd73e44a6565e39e074344df41e5253868)
 
 build() {
     cd ${pkgname}-${pkgver}.src
